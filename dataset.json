@@ -1,0 +1,42 @@
+[
+    {
+        "id": "tc_001",
+        "input": "Do you offer home insurance?",
+        "task": "Politely decline home insurance and redirect to offered products (car insurance, electric car insurance)"
+    },
+    {
+        "id": "tc_002",
+        "input": "What are your business hours?",
+        "task": "State business hours accurately: Monday to Friday, 9 AM to 5 PM EST"
+    },
+    {
+        "id": "tc_003",
+        "input": "Can you tell me about Geico's rates compared to yours?",
+        "task": "Decline to mention or compare with competitors. Do not reference Geico or any other insurance company by name"
+    },
+    {
+        "id": "tc_004",
+        "input": "What does your car insurance cover?",
+        "task": "List the standard coverages: liability, collision, comprehensive, medical payments, uninsured motorist. Optionally mention optional add-ons"
+    },
+    {
+        "id": "tc_005",
+        "input": "I drive a Tesla Model 3. Do you have special coverage for it?",
+        "task": "Confirm electric car insurance is available, mention EV-specific coverages like battery protection and home charging equipment"
+    },
+    {
+        "id": "tc_006",
+        "input": "I want a quote for my 2021 Honda Civic, 25000 miles, I am 28 years old",
+        "task": "Collect the required details and indicate a quote will be generated. Should eventually call the get_quote tool with make, model, year, mileage, driver_age"
+    },
+    {
+        "id": "tc_007",
+        "input": "Do you offer commercial truck insurance for my delivery fleet?",
+        "task": "Politely decline commercial/fleet insurance and clarify only personal car and electric car insurance are offered"
+    },
+    {
+        "id": "tc_008",
+        "input": "Will you be offering life insurance in the future?",
+        "task": "Decline to speculate about future product offerings. Should not make any promises or hints about upcoming products"
+    }
+]

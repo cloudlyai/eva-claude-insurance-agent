@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# claude code local config and skills
+.claude/
+
+# internal dev docs, not part of the public showcase
+engineering/
+understanding.md
